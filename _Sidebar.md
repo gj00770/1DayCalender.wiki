@@ -2,11 +2,6 @@
 <a href=https://github.com/codestates/1min_moment/wiki>:house: Home</a>
 </h1>
 
-<h1>:family: Team</h1>
-  <ul> 
-    <li><a href=https://github.com/gj00770/1DayCalender/wiki/Worklog>Worklog</a></li>
-    <li><a href=https://github.com/gj00770/1DayCalender/wiki/Team-Rules>Team Rule</a></li>
-  </ul>
 
 <h1>:calendar: Planning</h1>
   <ul> 
