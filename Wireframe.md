@@ -1,6 +1,6 @@
 ![](https://cdn.discordapp.com/attachments/755340571475968056/911879324578238524/unknown.png)
 ![](https://cdn.discordapp.com/attachments/755340571475968056/911879485828259891/unknown.png)
 ![](https://cdn.discordapp.com/attachments/755340571475968056/911879605093302302/unknown.png)
-![](https://media.discordapp.net/attachments/755340571475968056/911879736710545488/unknown.png)
+![](https://cdn.discordapp.com/attachments/755340571475968056/911881148672655430/unknown.png)
 ![](https://cdn.discordapp.com/attachments/755340571475968056/911879855803629601/unknown.png)
 ![](https://cdn.discordapp.com/attachments/755340571475968056/911879912896475196/unknown.png)
