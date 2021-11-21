@@ -1,1 +1,1 @@
-https://www.figma.com/file/BmypNVVw2ttmjMjjFhIQzj/%EC%9D%B4%EA%B1%B4-ui
+![](https://cdn.discordapp.com/attachments/755340571475968056/911890414297026590/unknown.png)
